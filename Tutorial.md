@@ -139,4 +139,4 @@ Since we know `1` is the last number before reaching `0`, we can save every numb
 
 *Go to the last cell (which is `1`!)*
 
-This not only get's us the value `1` quickly, but also a list of every other number!
+This not only get's us the value `1` quickly, but also a list of every other number! From here on, we can easily copy `1` and paste it, reliability increasing by `1`. Using similar methods, we can now increase or decrease reliably by any desired number.
