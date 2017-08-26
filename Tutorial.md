@@ -41,7 +41,7 @@ As you many have noticed, the `+` function can increment not only by `1`, but to
 
 #### Part 1: A thought process
 
-Simply running the function `+` will give us a random positive number (mod `255`). What we need is an algorithm that will map any positive number to `1`).
+Simply running the function `+` will give us a random positive number (mod `256`). What we need is an algorithm that will map any positive number to `1`).
 
 So far, the only two numbers we can be sure about are `0` and `255`. We can achieve `255` by simply applying `-` to a cell with a value of `0`. So we'll have to work with those.
 
@@ -65,7 +65,7 @@ What we get is the value `255 + 255 mod 256` = `254`.
 
 Repeating this process one more time (`-?!!`) yields `254`. Therefore, by using the copy and paste functions, we have successfully developed a method to reliably decrease by one!
 
-With that, we not have reliable access to every number from `0` to `255`.
+With that in mind, we now have reliable access to every number from `0` to `255`.
 
 #### Part 3: A small problem
 
