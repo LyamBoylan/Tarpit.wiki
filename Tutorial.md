@@ -11,7 +11,7 @@ Symbol|Function|Description
 ------|--------|-----------
 `>`|Move right|Moves the data pointer right by one
 `<`|Move left|Moves the data pointer left by one
-`|`|Generate|Generates a new number inside the cell (`0`-`255` inclusively)
+`\|`|Generate|Generates a new number inside the cell (`0`-`255` inclusively)
 `+`|Increase|Increases the cell to a random value between itself and `255`
 `-`|Decrease|Decreases the cell to a random value between `0` and itself
 `.`|Printout|Prints the cell's ASCII valui
