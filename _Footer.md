@@ -1,0 +1,1 @@
+*Easy to learn, hard to use*
