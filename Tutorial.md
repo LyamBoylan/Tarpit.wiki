@@ -39,7 +39,7 @@ The best learning comes from example. In the following tutorial, we'll work our 
 
 As you many have noticed, the `+` function can increment not only by `1`, but to any number above the cell's value up to `255`. Hence, trying to increase a cells value by one already poses a challenge. Therefore me must think creatively.
 
-#### Part 1: A though process
+#### Part 1: A thought process
 
 Simply running the function `+` will give us a random positive number (mod `255`). What we need is an algorithm that will map any positive number to `1`).
 
