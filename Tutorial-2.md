@@ -20,4 +20,4 @@ There's still one more thing we can do to make it run just slightly faster.
 
         ->+[?>[-]!<<?>!]>
 
-Changing the second `-` to a `+` saves a few microseconds of processing. This is because we don't need to start at `255` as any positive number will do.
+Changing the second `-` to a `+` saves a few microseconds of processing. This is because we don't need to start at `255` to get to `1`, as any positive number will do.
