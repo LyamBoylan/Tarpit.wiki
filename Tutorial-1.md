@@ -1,6 +1,10 @@
 
 # Up for a challenge?
 
+*Looking for [part 2]?*
+
+[part 2]:https://github.com/LyamBoylan/Tarpit/wiki/Tutorial-2
+
 ## Background
 
 Tarpit uses [Brainfuck]'s classic *tape* as a workspace. Likewise, the tape contains 30000 *cells* each capable of containing an ASCII value between `0` and `255` inclusively. Tape and cell *wrapping* is a mandatory feature. In total, Tarpit uses 15 characters to differentiate between *9 functions* and *3 statements*. Hence, each character can be compressed into a single byte if desired.
