@@ -1,7 +1,7 @@
 
 ### Simple
 
-This program print's `Hello, World!`, each line printing the corresponding letter(s).
+This program prints `Hello, World!`, each line printing the corresponding letter(s).
 
 Each value is derived from the [list of constants].
 
