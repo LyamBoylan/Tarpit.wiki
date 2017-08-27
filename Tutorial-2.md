@@ -44,51 +44,51 @@ As you see, the ladder is much more efficient.
 
 From here on, it's pretty much 'pick and paste'. Just pick the ASCII value of the character needed, paste the equivalent code from the [list of constants]; and repeat.
 
--?!!!!?!?!?!!!!?!?!!?!!!!.
+    -?!!!!?!?!?!!!!?!?!!?!!!!.
 
 *H*
 
->+[?!]>-!?!!?!!?!!.
+    >+[?!]>-!?!!?!!?!!.
 
 *He*
 
->-?!!!!!!?!!!!!!?>-!!!..
+    >-?!!!!!!?!!!!!!?>-!!!..
 
 *Hell*
 
->-?!!?!!!?!!!?>-!!!.
+    >-?!!?!!!?!!!?>-!!!.
 
 *Hello*
 
->-?!!!!!!?!?!!!!?!?!!!!!!.
+    >-?!!!!!!?!?!!!!?!?!!!!!!.
 
 *Hello,*
 
->-?!!!?!!!!!!?!?!!!.
+    >-?!!!?!!!!!!?!?!!!.
 
-*Hello, *
+*Hello, (space)*
 
->-?!!!?!!?!!!!!!?>-!!.
+    >-?!!!?!!?!!!!!!?>-!!.
 
 *Hello, W*
 
-<<<<.
+    <<<<.
 
 *Hello, Wo (let's use our previous `o`)*
 
->>>>>-?!!!!!!?!!!?>-!!!!!?>-!.
+    >>>>>-?!!!!!!?!!!?>-!!!!!?>-!.
 
 *Hello, Wor*
 
-<<<<<<<<<.
+    <<<<<<<<<.
 
 *Hello, Worl*
 
->>>>>>>>>>+[?!]>-!?!!?!!?>-!!!.
+    >>>>>>>>>>+[?!]>-!?!!?!!?>-!!!.
 
 *Hello, World*
 
->-?!!!!!!?!!!!!!?!!!!?!!.
+    >-?!!!!!!?!!!!!!?!!!!?!!.
 
 *Hello, World!*
 
